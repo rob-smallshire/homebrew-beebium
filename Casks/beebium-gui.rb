@@ -16,11 +16,11 @@
 cask "beebium-gui" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.25.2"
+  version "0.25.3"
   # Placeholders (distinct per arch so `brew style` is satisfied); the real
   # per-architecture hashes are pinned by sync-gui-cask.sh at release time.
-  sha256 arm:   "b13b6ec41889d19cd50279d8aa03b000c8626a0c6580e51889d2722a0ee52ba7",
-         intel: "adb65983ea95c2e2fc9501d747479df36ad7406910644b6a71d59daafb4b6227"
+  sha256 arm:   "2107f4d44c1d87a3c29322af91ea495d726afe75839e5f2e7aa62cfe33a93a0d",
+         intel: "cd9fa85efe46b319579d2117faa2a85e9b6f406989724df387fe40f14aeabbc6"
 
   url "https://github.com/rob-smallshire/beebium/releases/download/v#{version}/Beebium-#{version}-macos-#{arch}.dmg"
   name "Beebium"
