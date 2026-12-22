@@ -12,8 +12,8 @@
 class BeebiumServer < Formula
   desc "Headless BBC Micro emulator servers"
   homepage "https://github.com/rob-smallshire/beebium"
-  url "https://github.com/rob-smallshire/beebium/archive/refs/tags/v0.27.1.tar.gz"
-  sha256 "9c0a6a5173da801796db7feadc8153aecfa389fab7ded399d82f35e0c8f2006b"
+  url "https://github.com/rob-smallshire/beebium/archive/refs/tags/v0.28.0.tar.gz"
+  sha256 "69ecc1e845e46ce51fdd5f6c3d154acf841083e7c906b3e9b5f702c06ef3317e"
   license "GPL-3.0-or-later"
   head "https://github.com/rob-smallshire/beebium.git", branch: "master"
 
@@ -100,6 +100,8 @@ class BeebiumServer < Formula
     # blank-discs.
     blank_discs = shell_output("#{bin}/beebium-model-b --format tsv list-blank-discs")
     assert_match(/^Acorn DFS 80T SS 200K\t/, blank_discs)
+    blank_hard_discs = shell_output("#{bin}/beebium-model-b --format tsv list-blank-hard-discs")
+    assert_match(/^Acorn ADFS 10 MB\t/, blank_hard_discs)
 
     # ROM discovery: a headless screenshot loads the MOS from libexec/share/
     # beebium/roms, runs briefly and exits on its own, so no server has to be
