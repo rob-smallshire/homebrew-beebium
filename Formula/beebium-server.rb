@@ -12,8 +12,8 @@
 class BeebiumServer < Formula
   desc "Headless BBC Micro emulator servers"
   homepage "https://github.com/rob-smallshire/beebium"
-  url "https://github.com/rob-smallshire/beebium/archive/refs/tags/v0.29.0.tar.gz"
-  sha256 "bd938cc4f4823d3d9e3fb4f24caa5d13c1df363715e5c3ad360ab8eb51439257"
+  url "https://github.com/rob-smallshire/beebium/archive/refs/tags/v0.30.0.tar.gz"
+  sha256 "af4cc23512ceb8cfa2d9ff1991f0cd170d54fc1bdded41a7e007adf2d19efb81"
   license "GPL-3.0-or-later"
   head "https://github.com/rob-smallshire/beebium.git", branch: "master"
 
